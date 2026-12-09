@@ -34,7 +34,7 @@ const allWords = [
     { en: "tend", uz: "moyil boʻlmoq, odatlanmoq", ex: "People tend to eat more when they are stressed." },
     { en: "excited", uz: "xursand, hayajonlangan, zavqlangan", ex: "The kids are very excited about the upcoming trip." },
     { en: "spectacular", uz: "ajoyib, hayratlanarli", ex: "The view from the top of the mountain was spectacular." },
-    { en: "housemate", uz: "uydoshi", ex: "My housemate and I share the rent equally." }
+    { en: "housemate", uz: "uydoshi", ex: "My housemate and I share the rent equally." },
     { en: "biopic", uz: "biografik film (mashhur shaxs hayoti haqidagi kino)", ex: "We watched an inspiring biopic about a famous scientist." },
     { en: "action", uz: "harakat, jangari (janr)", ex: "He loves movies full of fast cars and exciting action." },
     { en: "documentary", uz: "hujjatli film", ex: "I watched a fascinating documentary about wildlife in Africa." },
