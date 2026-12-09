@@ -197,16 +197,16 @@ window.addEventListener('pointerup', () => {
     currentX = 0;
 });
 loadCard();
-const audioPlayer = new Audio();
-
-function playAudio(text) {
-    if (!text) return;
-    // Tugma bosilgan zahoti (kechikishsiz) to'g'ridan-to'g'ri MP3 oqimini ulash:
-    audioPlayer.src = `https://youdao.com{encodeURIComponent(text)}&type=2`;
-    audioPlayer.play().catch(err => {
-        console.log("Audio xatosi:", err);
-    });
+function speakWord() {
+    if (index >= words.length) return;
+    const msg = new SpeechSynthesisUtterance(words[index].en);
+    msg.lang = 'en-US';
+    window.speechSynthesis.speak(msg);
 }
 
-function speakWord() { if (index < words.length) playAudio(words[index].en); }
-function speakQuizWord() { if (quizIndex < quizQuestions.length) playAudio(quizQuestions[quizIndex].en); }
+function speakQuizWord() {
+    if (quizIndex >= quizQuestions.length) return;
+    const msg = new SpeechSynthesisUtterance(quizQuestions[quizIndex].en);
+    msg.lang = 'en-US';
+    window.speechSynthesis.speak(msg);
+}
