@@ -197,17 +197,43 @@ window.addEventListener('pointerup', () => {
     currentX = 0;
 });
 loadCard();
+const audioPlayer = new Audio();
+
 function playAudio(text) {
     if (!text) return;
-    const url = `https://google.com{encodeURIComponent(text)}`;
-    const audio = new Audio(url);
-    audio.play().catch(() => {
-        window.speechSynthesis.cancel();
+    const cleanWord = text.trim().toLowerCase();
+    
+    // 1. Dictionary API orqali haqiqiy diktor audiosini olish
+    fetch(`https://dictionaryapi.dev{encodeURIComponent(cleanWord)}`)
+        .then(res => res.json())
+        .then(data => {
+            let mp3 = '';
+            if (Array.isArray(data)) {
+                for (let entry of data) {
+                    const found = entry.phonetics.find(p => p.audio && p.audio.length > 0);
+                    if (found) { mp3 = found.audio; break; }
+                }
+            }
+            if (mp3) {
+                audioPlayer.src = mp3;
+                audioPlayer.play();
+            } else {
+                fallbackSpeak(text);
+            }
+        })
+        .catch(() => fallbackSpeak(text));
+}
+
+function fallbackSpeak(text) {
+    // Agar ibora (2-3 ta so'z) bo'lsa, telefonning o'z ovozini ishlatish
+    if ('speechSynthesis' in window) {
         const msg = new SpeechSynthesisUtterance(text);
         msg.lang = 'en-US';
+        msg.rate = 0.85;
         window.speechSynthesis.speak(msg);
-    });
+    }
 }
+
 function speakWord() { if (index < words.length) playAudio(words[index].en); }
 function speakQuizWord() { if (quizIndex < quizQuestions.length) playAudio(quizQuestions[quizIndex].en); }
 
