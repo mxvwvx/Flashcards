@@ -197,3 +197,17 @@ window.addEventListener('pointerup', () => {
     currentX = 0;
 });
 loadCard();
+function playAudio(text) {
+    if (!text) return;
+    const url = `https://google.com{encodeURIComponent(text)}`;
+    const audio = new Audio(url);
+    audio.play().catch(() => {
+        window.speechSynthesis.cancel();
+        const msg = new SpeechSynthesisUtterance(text);
+        msg.lang = 'en-US';
+        window.speechSynthesis.speak(msg);
+    });
+}
+function speakWord() { if (index < words.length) playAudio(words[index].en); }
+function speakQuizWord() { if (quizIndex < quizQuestions.length) playAudio(quizQuestions[quizIndex].en); }
+
