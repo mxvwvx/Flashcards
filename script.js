@@ -35,6 +35,22 @@ const allWords = [
     { en: "excited", uz: "xursand, hayajonlangan, zavqlangan", ex: "The kids are very excited about the upcoming trip." },
     { en: "spectacular", uz: "ajoyib, hayratlanarli", ex: "The view from the top of the mountain was spectacular." },
     { en: "housemate", uz: "uydoshi", ex: "My housemate and I share the rent equally." }
+    { en: "biopic", uz: "biografik film (mashhur shaxs hayoti haqidagi kino)", ex: "We watched an inspiring biopic about a famous scientist." },
+    { en: "action", uz: "harakat, jangari (janr)", ex: "He loves movies full of fast cars and exciting action." },
+    { en: "documentary", uz: "hujjatli film", ex: "I watched a fascinating documentary about wildlife in Africa." },
+    { en: "science fiction film", uz: "ilmiy-fantastik film", ex: "Interstellar is my favorite science fiction film." },
+    { en: "historical drama", uz: "tarixiy drama", ex: "The actors wore traditional clothes in the historical drama." },
+    { en: "tiredness", uz: "charchoq, holsizlik", ex: "After working all day, she felt a deep sense of tiredness." },
+    { en: "convenience", uz: "qulaylik, osonlik", ex: "Online shopping offers great convenience for busy people." },
+    { en: "environmental", uz: "ekologik, atrof-muhitga oid", ex: "Air pollution is a serious environmental problem." },
+    { en: "excellence", uz: "mukammallik, aʼlo daraja", ex: "The university is known for its academic excellence." },
+    { en: "romance", uz: "romantika, ishqiy film yoki hikoya", ex: "She enjoys reading novels about love and romance." },
+    { en: "responsibility", uz: "masʼuliyat, javobgarlik", ex: "Taking care of a pet is a big responsibility." },
+    { en: "excitement", uz: "hayajon, zavq-shavq, quvonch", ex: "The children jumped with excitement when they saw the snow." },
+    { en: "action film", uz: "jangari film", ex: "They went to the cinema to see a new action film." },
+    { en: "entertainment", uz: "koʻngil ochish, hordiq", ex: "Television is a common source of home entertainment." },
+    { en: "importance", uz: "ahamiyat, muhimlik", ex: "Teachers always emphasize the importance of reading." },
+    { en: "appearance", uz: "tashqi koʻrinish, paydo boʻlish", ex: "You shouldn't judge people only by their appearance." }
 ];
 let savedData = JSON.parse(localStorage.getItem('flashcardProgress'));
 let mistakeStats = JSON.parse(localStorage.getItem('flashcardMistakes')) || {};
