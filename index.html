@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> mxvwvx</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="top-bar">
+        <h3>Cards</h3>
+        <div class="top-btns">
+            <button class="top-btn quiz-toggle" id="mode-btn" onclick="toggleQuizMode()">📝 Test</button>
+            <button class="top-btn" onclick="openStats()" title="Statistika">📊</button>
+            <button class="top-btn" onclick="shuffleWords()" title="Aralashtirish">🔀</button>
+        </div>
+    </div>
+
+    <!-- KARTOCHKALAR BO'LIMI -->
+    <div id="flashcard-section" class="section-wrap">
+        <div class="stats">
+            <span class="no-text">❌ Bilmayman: <b id="unknown-count">0</b></span>
+            <span class="progress" id="progress">1 / 36</span>
+            <span class="yes-text">✅ Bilaman: <b id="known-count">0</b></span>
+        </div>
+
+        <div class="card-area" id="card-area">
+            <div class="card" id="card">
+                <div class="front">
+                    <span class="badge yes" id="badge-yes">BILAMAN</span>
+                    <span class="badge no" id="badge-no">BILMAYMAN</span>
+                    <h2 id="word-front">So'z</h2>
+                    <small>Tarjima va misol uchun bosing</small>
+                </div>
+                <div class="back">
+                    <h2 id="word-back">Tarjima</h2>
+                    <div class="example-box">
+                        <span class="ex-label">Misol:</span>
+                        <p id="word-example">Example sentence</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="controls" id="controls">
+            <button class="btn no" onclick="swipeLeft()">✕</button>
+            <button class="btn sound" onclick="speakWord()">🔊</button>
+            <button class="btn yes" onclick="swipeRight()">✓</button>
+        </div>
+
+        <div class="finish-box" id="finish-box" style="display: none;">
+            <h2>Tugadi! 🎉</h2>
+            <p id="summary"></p>
+            <button class="action-btn red" id="retry-btn" onclick="retryUnknown()">🔄 Bilmaganlarni qayta yodlash</button>
+            <button class="action-btn green" onclick="toggleQuizMode()">📝 Bilimni testda sinash</button>
+            <button class="action-btn blue" onclick="restartAll()">♻️ Barchasini boshidan</button>
+        </div>
+    </div>
+
+    <!-- TEST (QUIZ) BO'LIMI -->
+    <div id="quiz-section" class="section-wrap" style="display: none;">
+        <div class="stats">
+            <span class="progress" id="quiz-progress">Savol: 1 / 10</span>
+            <span class="yes-text">Ball: <b id="quiz-score">0</b></span>
+        </div>
+
+        <div class="quiz-box" id="quiz-box">
+            <div class="quiz-word-card">
+                <span class="ex-label">So'zning tarjimasini toping:</span>
+                <h2 id="quiz-question">Word</h2>
+                <button class="quiz-sound-btn" onclick="speakQuizWord()">🔊 Eshitish</button>
+            </div>
+            <div class="quiz-options" id="quiz-options"></div>
+        </div>
+
+        <div class="finish-box" id="quiz-finish" style="display: none;">
+            <h2>Test yakunlandi! 🏆</h2>
+            <p id="quiz-result-text"></p>
+            <button class="action-btn green" onclick="startQuiz()">🔄 Yana test ishlash</button>
+            <button class="action-btn blue" onclick="toggleQuizMode()">🃏 Kartochkalarga qaytish</button>
+        </div>
+    </div>
+
+    <!-- STATISTIKA OYNASI -->
+    <div class="modal-bg" id="stats-modal" style="display: none;" onclick="closeStats()">
+        <div class="modal-box" onclick="event.stopPropagation()">
+            <div class="modal-head">
+                <h3>📊 Mening Statistikam</h3>
+                <button class="close-btn" onclick="closeStats()">✕</button>
+            </div>
+            <div class="modal-body">
+                <h4>🔥 Eng ko'p xato qilingan so'zlar</h4>
+                <div id="mistakes-list" class="stat-list"></div>
+                <h4 style="margin-top: 20px;">🕒 Oldingi natijalar tarixi</h4>
+                <div id="history-list" class="stat-list"></div>
+            </div>
+            <button class="clear-stats-btn" onclick="clearAllStats()">🗑️ Statistikani tozalash</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
