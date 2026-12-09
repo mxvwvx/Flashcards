@@ -55,7 +55,7 @@ const allWords = [
 let savedData = JSON.parse(localStorage.getItem('flashcardProgress'));
 let mistakeStats = JSON.parse(localStorage.getItem('flashcardMistakes')) || {};
 let sessionHistory = JSON.parse(localStorage.getItem('flashcardHistory')) || [];
-let words = savedData ? savedData.words : [...allWords];
+let words = (savedData && savedData.words.length === allWords.length) ? savedData.words : [...allWords];
 let unknownWords = savedData ? savedData.unknownWords : [];
 let index = savedData ? savedData.index : 0;
 let known = savedData ? savedData.known : 0;
