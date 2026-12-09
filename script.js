@@ -35,7 +35,7 @@ const allWords = [
     { en: "excited", uz: "xursand, hayajonlangan, zavqlangan", ex: "The kids are very excited about the upcoming trip." },
     { en: "spectacular", uz: "ajoyib, hayratlanarli", ex: "The view from the top of the mountain was spectacular." },
     { en: "housemate", uz: "uydoshi", ex: "My housemate and I share the rent equally." },
-    { en: "biopic", uz: "biografik film (mashhur shaxs hayoti haqidagi kino)", ex: "We watched an inspiring biopic about a famous scientist." },
+    { en: "biopic", uz: "biografik film", ex: "We watched an inspiring biopic about a famous scientist." },
     { en: "action", uz: "harakat, jangari (janr)", ex: "He loves movies full of fast cars and exciting action." },
     { en: "documentary", uz: "hujjatli film", ex: "I watched a fascinating documentary about wildlife in Africa." },
     { en: "science fiction film", uz: "ilmiy-fantastik film", ex: "Interstellar is my favorite science fiction film." },
@@ -67,9 +67,7 @@ const exampleText = document.getElementById('word-example');
 const badgeYes = document.getElementById('badge-yes');
 const badgeNo = document.getElementById('badge-no');
 
-function saveProgress() {
-    localStorage.setItem('flashcardProgress', JSON.stringify({ words, unknownWords, index, known, unknown }));
-}
+function saveProgress() { localStorage.setItem('flashcardProgress', JSON.stringify({ words, unknownWords, index, known, unknown })); }
 
 function loadCard() {
     document.getElementById('known-count').innerText = known;
@@ -128,7 +126,7 @@ function retryUnknown() { words = [...unknownWords]; reset(); }
 function restartAll() { words = [...allWords]; reset(); }
 function shuffleWords() { isQuizMode ? startQuiz() : (words.sort(() => Math.random() - 0.5), reset()); }
 function reset() { unknownWords = []; index = 0; known = 0; unknown = 0; saveProgress(); loadCard(); }
-function speakWord() { if (index < words.length) { speechSynthesis.cancel(); const m = new SpeechSynthesisUtterance(words[index].en); m.lang = 'en-US'; speechSynthesis.speak(m); } }
+function speakWord() { if (index < words.length) { const m = new SpeechSynthesisUtterance(words[index].en); m.lang = 'en-US'; window.speechSynthesis.speak(m); } }
 
 let isQuizMode = false, quizQuestions = [], quizIndex = 0, quizScore = 0, canAnswer = true;
 
@@ -181,7 +179,7 @@ function checkAnswer(btn, ok, ans) {
     setTimeout(() => { quizIndex++; loadQuizQuestion(); }, 1000);
 }
 
-function speakQuizWord() { if (quizIndex < quizQuestions.length) { speechSynthesis.cancel(); const m = new SpeechSynthesisUtterance(quizQuestions[quizIndex].en); m.lang = 'en-US'; speechSynthesis.speak(m); } }
+function speakQuizWord() { if (quizIndex < quizQuestions.length) { const m = new SpeechSynthesisUtterance(quizQuestions[quizIndex].en); m.lang = 'en-US'; window.speechSynthesis.speak(m); } }
 
 function openStats() {
     const mDiv = document.getElementById('mistakes-list'), hDiv = document.getElementById('history-list');
@@ -213,16 +211,3 @@ window.addEventListener('pointerup', () => {
     currentX = 0;
 });
 loadCard();
-function speakWord() {
-    if (index >= words.length) return;
-    const msg = new SpeechSynthesisUtterance(words[index].en);
-    msg.lang = 'en-US';
-    window.speechSynthesis.speak(msg);
-}
-
-function speakQuizWord() {
-    if (quizIndex >= quizQuestions.length) return;
-    const msg = new SpeechSynthesisUtterance(quizQuestions[quizIndex].en);
-    msg.lang = 'en-US';
-    window.speechSynthesis.speak(msg);
-}
