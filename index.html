@@ -3,13 +3,36 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> mxvwvx</title>
+    <title>mxvwvx</title>
     <link rel="stylesheet" href="style.css">
+    <style>
+        /* Tepadagi tugmalarni o'rtaga tekislash */
+        .top-bar {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        /* Pastki qismdagi chiroyli iqtibos dizayni */
+        .motivation-footer {
+            margin: 35px auto 15px auto;
+            padding: 8px 18px;
+            max-width: fit-content;
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 50px;
+            color: #94a3b8;
+            font-size: 13px;
+            font-style: italic;
+            text-align: center;
+            letter-spacing: 0.3px;
+        }
+    </style>
 </head>
 <body>
 
     <div class="top-bar">
-        <h3>If you forget the words, the ruler will remind you!</h3>
         <div class="top-btns">
             <button class="top-btn quiz-toggle" id="mode-btn" onclick="toggleQuizMode()">📝 Test</button>
             <button class="top-btn" onclick="openStats()" title="Statistika">📊</button>
@@ -98,6 +121,11 @@
             <button class="clear-stats-btn" onclick="clearAllStats()">🗑️ Statistikani tozalash</button>
         </div>
     </div>
+
+    <!-- CHIROYLI PASTKI YOZUV -->
+    <footer class="motivation-footer">
+        📏 If you forget the words, the ruler will remind you!
+    </footer>
 
     <script src="script.js?v=6"></script>
 </body>
