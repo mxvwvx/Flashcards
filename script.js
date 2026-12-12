@@ -1,6 +1,6 @@
 const allWords = [
 
-{ en: "If you forget the words, the ruler will remind you!", uz: "Agar so'zlarni unutsang, lineyka eslatib qo'yadi!", ex: "" },
+{ en: "If you forget the words, the ruler will remind you!", uz: "Agar so'zlarni unutsang, lineyka eslatib qo'yadi!", ex:  },
 ];
 let savedData = JSON.parse(localStorage.getItem('flashcardProgress'));
 let mistakeStats = JSON.parse(localStorage.getItem('flashcardMistakes')) || {};
