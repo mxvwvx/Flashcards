@@ -40,6 +40,23 @@ const allWords = [
 { en: "staircase", uz: "zina", ex: "Walk up the staircase to reach the upper rooms." },
 { en: "studio", uz: "ijodiy xona, studiya", ex: "The designer works in a quiet studio every day." },
 { en: "terraced house", uz: "ketma-ket ulangan uy", ex: "They bought a terraced house in a quiet street." },   
+{ en: "prove", uz: "dalil bilan isbotlamoq", ex: "Scientists try to prove that the drug works." },
+{ en: "according", uz: "ga ko'ra, aytishicha", ex: "According to the news, it will rain tomorrow." },
+{ en: "convince", uz: "ishontirmoq", ex: "She tried to convince him to stay home." },
+{ en: "holding", uz: "qo'lda ushlab turmoq", ex: "He was holding a cup of coffee." },
+{ en: "earbuds", uz: "quloqchin, kichik quloqchinlar", ex: "I wear earbuds while listening to music." },
+{ en: "debate", uz: "munozara", ex: "They had a long debate about the new rules." },
+{ en: "microwave", uz: "mikroto'lqinli pech", ex: "Heat the soup in the microwave for two minutes." },
+{ en: "amount", uz: "miqdor", ex: "A large amount of money was spent on the project." },
+{ en: "detect", uz: "aniqlamoq, topmoq", ex: "Sensors can detect smoke in the room." },
+{ en: "heat", uz: "issiqlik", ex: "We felt the heat from the sun right away." },
+{ en: "radiation", uz: "nurlanish", ex: "Too much radiation can be dangerous to health." },
+{ en: "still", uz: "hanuz, hali ham", ex: "He is still working on his assignment." },
+{ en: "proof", uz: "dalil, isbot", ex: "Do you have any proof of what you said?" },
+{ en: "salesman", uz: "savdogar, sotuvchi", ex: "The salesman showed us the newest model." },
+{ en: "claim", uz: "da'vo qilmoq, ta'kidlamoq", ex: "They claim the product is completely safe." },
+{ en: "means", uz: "vosita, usul", ex: "Email is a fast means of communication." },
+{ en: "keep talking", uz: "gapirishni davom ettir", ex: "Please keep talking, I am listening carefully." },
 ];
 let savedData = JSON.parse(localStorage.getItem('flashcardProgress'));
 let mistakeStats = JSON.parse(localStorage.getItem('flashcardMistakes')) || {};
