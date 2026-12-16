@@ -33,6 +33,46 @@ const allWords = [
 { en: "below", uz: "quyi, pastda", ex: "Below you will find the list of items." },
 { en: "according to", uz: "…ga koʻra, …ga binoan", ex: "According to the teacher, the test is tomorrow." },
 
+// Yangi so'zlar
+{ en: "attack", uz: "kimnidir zarar yetkazmoq, oʻldirmoq", ex: "The police arrested the man who tried to attack the officer." },
+{ en: "sausage", uz: "sosiska, kolbasa", ex: "He likes to eat a hot sausage for breakfast." },
+{ en: "cultural", uz: "madaniy", ex: "We learned about the cultural traditions of this country." },
+{ en: "savoury", uz: "shoʻr, achchiq, shirin boʻlmagan taom", ex: "I prefer to eat a savoury snack instead of sweet cake." },
+{ en: "collected", uz: "yigʻilgan, toʻplangan; vazmin, xotirjam", ex: "The seaweed is collected from the sea and then boiled." },
+{ en: "ingredient", uz: "tarkibiy qism", ex: "Flour is a basic ingredient in bread." },
+{ en: "addition", uz: "qoʻshish", ex: "The addition of the two numbers gives ten." },
+{ en: "laverbread", uz: "suvsiz dengiz oʻtidan tayyorlanadigan taom", ex: "People in Wales like to eat laverbread for breakfast." },
+{ en: "pastry", uz: "xamirli shirinlik, pishiriq", ex: "I bought a chocolate pastry for breakfast." },
+{ en: "roll", uz: "rol, oʻram", ex: "He cut a piece of tape from the roll." },
+{ en: "chutney", uz: "achchiq mevali sous", ex: "She served mango chutney with the grilled chicken." },
+{ en: "pick", uz: "tanlamoq, tanlab olish", ex: "She will pick a dress for the party." },
+{ en: "region", uz: "hudud, mintaqa", ex: "The climate varies from one region to another." },
+{ en: "change", uz: "oʻzgarmoq, oʻzgartirmoq", ex: "The weather can change very quickly in the mountains." },
+{ en: "instead", uz: "boshqasining oʻrniga", ex: "She took the bus instead of driving." },
+{ en: "leche", uz: "sut", ex: "She poured leche into the cup." },
+{ en: "adult", uz: "katta yoshdagi odam, voyaga yetgan shaxs", ex: "Tickets are ten dollars for an adult." },
+{ en: "include", uz: "ichiga olmoq, oʻz ichiga olmoq", ex: "Does the price include breakfast?" },
+{ en: "roti", uz: "yassi non", ex: "We ate warm roti with curry for dinner." },
+{ en: "completely", uz: "butunlay, toʻliq", ex: "I completely forgot about the meeting." },
+{ en: "kind of", uz: "biroz", ex: "I am kind of tired after working all day." },
+{ en: "alive", uz: "tirik", ex: "The plant is still alive even without water." },
+// Yangi qo'shilgan oshxona va taomga oid so'zlar:
+{ en: "seafood", uz: "dengiz mahsulotlari", ex: "This restaurant is famous for its fresh seafood." },
+{ en: "grilled", uz: "grilda pishirilgan", ex: "We had grilled chicken and vegetables for dinner." },
+{ en: "bitter", uz: "achchiq, taxir", ex: "Black coffee without sugar tastes very bitter." },
+{ en: "light", uz: "yengil (hazm boʻlishi oson)", ex: "I usually eat a light salad for lunch." },
+{ en: "grate", uz: "qirgʻichdan oʻtkazmoq", ex: "Please grate some cheese on top of the pasta." },
+{ en: "boil", uz: "qaynatmoq", ex: "Boil the water before adding the potatoes." },
+{ en: "chop", uz: "maydalab toʻgʻramoq", ex: "Chop the onions and carrots into small pieces." },
+{ en: "grill", uz: "grilda pishirmoq", ex: "We are going to grill burgers in the backyard." },
+{ en: "peel", uz: "poʻstini artmoq", ex: "You need to peel the apples before making the pie." },
+{ en: "stir", uz: "aralashtirmoq", ex: "Stir the soup slowly so it does not burn." },
+{ en: "pour", uz: "(suyuqlikni)quymoq", ex: "She poured hot tea into the cups." },
+{ en: "dairy products", uz: "sut mahsulotlari", ex: "Milk, cheese, and yogurt are common dairy products." },
+{ en: "roast", uz: "kuydirib qovurmoq", ex: "We always roast a turkey for the holiday dinner." },
+
+    
+
 ];
 let savedData = JSON.parse(localStorage.getItem('flashcardProgress'));
 let mistakeStats = JSON.parse(localStorage.getItem('flashcardMistakes')) || {};
