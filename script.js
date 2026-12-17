@@ -1,6 +1,4 @@
 const allWords = [
-
-const vocabulary = [
   { en: "waxy", uz: "mum bosgan, yog‘li", ex: "My hair felt waxy after I used that cheap hair conditioner." },
   { en: "condition", uz: "konditsioner qo‘llash", ex: "You should condition your hair after washing." },
   { en: "decent", uz: "qabul qilinadigan", ex: "The dress looks very decent today." },
@@ -60,6 +58,7 @@ const vocabulary = [
   { en: "concerto", uz: "konsert", ex: "The orchestra played a famous piano concerto by Mozart last night." },
   { en: "accepted", uz: "qabul qilmoq", ex: "She accepted the gift." },
   { en: "mention", uz: "eslatib o‘tish, tilga olish", ex: "He was pleased by the mention of his name." },
+  { en: "porridge", uz: "bo‘rik, jo‘xori bo‘risi", ex: "She eats porridge for breakfast every day." },
   { en: "charge", uz: "quvvatlamoq, zaryadlamoq", ex: "I need to charge my phone before we leave." },
   { en: "empty", uz: "bo‘shatmoq, bo‘sh", ex: "Please empty the trash bin in the kitchen." },
   { en: "fill something with", uz: "biror narsani ... bilan to‘ldirmoq", ex: "She filled the glass with cold water." },
@@ -69,12 +68,6 @@ const vocabulary = [
   { en: "switch off", uz: "o‘chirmoq (elektr jihozni)", ex: "Don't forget to switch off the TV before going to bed." },
   { en: "turn up", uz: "balandlatmoq, ko‘tarmoq (ovozni, haroratni)", ex: "Can you turn up the volume? I can't hear the music." },
   { en: "turn down", uz: "pasaytirmoq (ovozni, haroratni)", ex: "Please turn down the radio, it is too loud." }
-];
-
-
-
-    
-
 ];
 let savedData = JSON.parse(localStorage.getItem('flashcardProgress'));
 let mistakeStats = JSON.parse(localStorage.getItem('flashcardMistakes')) || {};
