@@ -71,7 +71,6 @@ const vocabulary = [
   { en: "turn down", uz: "pasaytirmoq (ovozni, haroratni)", ex: "Please turn down the radio, it is too loud." }
 ];
 
-];
 
 
     
