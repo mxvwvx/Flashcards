@@ -303,3 +303,28 @@ small { position: absolute; bottom: 20px; color: #94a3b8; font-size: 12px; }
     font-weight: 600;
     cursor: pointer;
 }
+/* AI ASSOTSIATSIYA */
+.ai-btn {
+    margin-top: 12px;
+    background: rgba(255, 255, 255, 0.2);
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    padding: 8px 14px;
+    border-radius: 12px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+.ai-btn:disabled { opacity: 0.6; cursor: wait; }
+.ai-box {
+    margin-top: 10px;
+    background: rgba(15, 23, 42, 0.7);
+    padding: 10px;
+    border-radius: 12px;
+    font-size: 12.5px;
+    color: #fef08a;
+    width: 100%;
+    text-align: left;
+    max-height: 95px;
+    overflow-y: auto;
+}
