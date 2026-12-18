@@ -36,7 +36,7 @@ const allWords = [
   { en: "release", uz: "chiqarmoq", ex: "The band will release a new album next week." },
   { en: "soloist", uz: "solo ijro etuvchi, solo chaluvchi", ex: "The violinist was a brilliant soloist in the concert." },
   { en: "accomplishment", uz: "yutuq, erishilgan muvaffaqiyat", ex: "Winning the award was a great accomplishment." },
-  { en: "accompany", uz: "biror narsaga qo‘shilib bo‘lish", ex: "The piano was accompanied by a violin." },
+  { en: "accompany", uz: "jo‘r bo‘lmoq", ex: "The piano was accompanied by a violin." },
   { en: "appearance", uz: "ko‘rinish", ex: "Her appearance surprised everyone at the party." },
   { en: "performance", uz: "chiqish, tomosha", ex: "The children gave a wonderful performance at the school show." },
   { en: "audience", uz: "tomoshabinlar", ex: "The audience clapped loudly after the great show." },
