@@ -1,5 +1,5 @@
 const allWords = [
-{ en: "waiter", uz: "ofitsiant", ex: "The waiter brought us the menu quickly.", hint: "wait (kutmoq) + er: buyurtmangizni kutib turadigan odam." },
+  { en: "waiter", uz: "ofitsiant", ex: "The waiter brought us the menu quickly.", hint: "wait (kutmoq) + er: buyurtmangizni kutib turadigan odam." },
   { en: "issue", uz: "muammo", ex: "We have a small issue with the car engine today.", hint: "IT'da \"issue\" — hal qilinishi kerak bo'lgan muammo." },
   { en: "respectful", uz: "odobli", ex: "Always be respectful to your teachers and parents.", hint: "respect (hurmat) + ful (to'la): hurmatga to'la." },
   { en: "accommodation", uz: "turar joy", ex: "We booked accommodation for the weekend.", hint: "Booking saytidagi \"accommodation\": mehmonxona, hostel, kvartira." },
@@ -34,7 +34,7 @@ const allWords = [
   { en: "surrounding", uz: "atrofdagi", ex: "The surrounding trees were very tall.", hint: "round (dumaloq): atrofni aylanib o'rab turgan." },
   { en: "approximately", uz: "taxminan", ex: "The meeting will last approximately two hours.", hint: "Matematikadagi approksimatsiya: taxminiy hisoblash." },
   { en: "freshman", uz: "1-kurs talabasi", ex: "The freshman attended orientation on Monday.", hint: "fresh (yangi) + man (odam): universitetga yangi kelgan." },
-  { en: "rude", uz: "qo'pol", ex: "He was rude to the new student.", hint: "\"Qo'pol ruda\": ishlov berilmagan tosh kabi qo'pol." },
+  { en: "rude", uz: "qo'pol, adabsiz", ex: "He was rude to the new student.", hint: "Hurmatni unutib keskin gapirish." },
   { en: "respond", uz: "javob bermoq", ex: "She responded that she would come later.", hint: "response — javob (ot), respond — javob bermoq (fe'l)." },
   { en: "responsible", uz: "mas'uliyatli", ex: "She is responsible for managing the team and their daily tasks.", hint: "response (javob) + ible: javob beradigan odam." },
   { en: "afterwards", uz: "keyin", ex: "We finished the meeting, and afterwards we went for coffee.", hint: "after (keyin) so'zi ichida turibdi." },
@@ -44,6 +44,28 @@ const allWords = [
   { en: "hurry", uz: "shoshilmoq", ex: "We must hurry to catch the bus.", hint: "Hurry up! — kinolarda eng ko'p eshitiladigan \"Tez bo'l!\"." },
   { en: "cafeteria", uz: "universitet oshxonasi", ex: "Students line up for coffee in the cafeteria.", hint: "cafe so'zi ichida: o'zingiz olib yeydigan kafe." },
   { en: "hurry out", uz: "shoshib chiqmoq", ex: "He hurried out after the meeting ended.", hint: "hurry (shoshilmoq) + out (tashqariga)." },
+  { en: "fair", uz: "adolatli, to'g'ri", ex: "The judge gave a fair decision.", hint: "Qoidaga mos, tarafkashliksiz." },
+  { en: "jump the queue", uz: "navbatsiz o'tmoq", ex: "It is rude to jump the queue at the store.", hint: "Navbatni buzib oldinga o'tish." },
+  { en: "polite", uz: "odobli, xushmuomala", ex: "Always be polite to strangers.", hint: "Iltimos va rahmat bilan muomala." },
+  { en: "steal", uz: "o'g'irlamoq", ex: "Someone tried to steal his bike.", hint: "Ruxsatsiz birovning mulkini olish." },
+  { en: "illegal", uz: "noqonuniy", ex: "Parking here is illegal.", hint: "Qonunga zid ish." },
+  { en: "wrong", uz: "noto'g'ri, xato", ex: "You gave the wrong answer.", hint: "To'g'ri javobning aksi." },
+  { en: "drop litter", uz: "axlat tashlamoq", ex: "Do not drop litter in the park.", hint: "Ko'chaga chiqindi tashlash." },
+  { en: "speed", uz: "tezlikni oshirmoq", ex: "He got a ticket for speeding.", hint: "Ruxsat etilgan tezlikdan o'tish." },
+  { en: "be against the law", uz: "qonunga zid bo'lmoq", ex: "Driving without a license is against the law.", hint: "Qonun taqiqlagan holat." },
+  { en: "lie", uz: "yolg'on gapirmoq", ex: "It is easy to tell when he lies.", hint: "Haqiqatni yashirib aytilgan gap." },
+  { en: "dishonest", uz: "insofsiz, yolg'onchi", ex: "The dishonest seller hid the defect.", hint: "Halol emas, aldaydigan." },
+  { en: "criminal", uz: "jinoyatchi", ex: "The police caught the criminal.", hint: "Jinoyat sodir etgan shaxs." },
+  { en: "judge", uz: "sudya, hakam", ex: "The judge listened to both sides.", hint: "Sudda qaror chiqaruvchi." },
+  { en: "motive", uz: "sabab, maqsad", ex: "Police are looking for a motive.", hint: "Jinoyatni undagan ichki sabab." },
+  { en: "prison", uz: "qamoqxona", ex: "He was sent to prison for five years.", hint: "Ozodlikdan mahrum qilish joyi." },
+  { en: "suspect", uz: "gumonlanuvchi", ex: "The police questioned a suspect.", hint: "Hali isbotlanmagan ayblanuvchi." },
+  { en: "thief", uz: "o'g'ri", ex: "A thief stole her bag at the station.", hint: "Yashirincha narsa oluvchi." },
+  { en: "victim", uz: "jabrlanuvchi", ex: "The victim called the police.", hint: "Zarar ko'rgan odam." },
+  { en: "witness", uz: "guvoh", ex: "A witness saw the accident.", hint: "Voqeani o'z ko'zi bilan ko'rgan odam." }
+];
+
+
 ];
 let savedData = JSON.parse(localStorage.getItem('flashcardProgress'));
 let mistakeStats = JSON.parse(localStorage.getItem('flashcardMistakes')) || {};
