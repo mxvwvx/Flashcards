@@ -33,7 +33,7 @@ const allWords = [
   { en: "blind", uz: "ko'rmas", ex: "The blind man uses a cane.", hint: "Blind test: ko'rmasdan sinab ko'rish." },
   { en: "surrounding", uz: "atrofdagi", ex: "The surrounding trees were very tall.", hint: "round (dumaloq): atrofni aylanib o'rab turgan." },
   { en: "approximately", uz: "taxminan", ex: "The meeting will last approximately two hours.", hint: "Matematikadagi approksimatsiya: taxminiy hisoblash." },
-  { en: "freshman", uz: "1-kurs talaba", ex: "The freshman attended orientation on Monday.", hint: "fresh (yangi) + man (odam): universitetga yangi kelgan." },
+  { en: "freshman", uz: "1-kurs talabasi", ex: "The freshman attended orientation on Monday.", hint: "fresh (yangi) + man (odam): universitetga yangi kelgan." },
   { en: "rude", uz: "qo'pol", ex: "He was rude to the new student.", hint: "\"Qo'pol ruda\": ishlov berilmagan tosh kabi qo'pol." },
   { en: "respond", uz: "javob bermoq", ex: "She responded that she would come later.", hint: "response — javob (ot), respond — javob bermoq (fe'l)." },
   { en: "responsible", uz: "mas'uliyatli", ex: "She is responsible for managing the team and their daily tasks.", hint: "response (javob) + ible: javob beradigan odam." },
@@ -42,7 +42,7 @@ const allWords = [
   { en: "properly", uz: "to'g'ri", ex: "You must do the job properly.", hint: "proper (to'g'ri, o'rinli) + ly: to'g'ri tarzda." },
   { en: "part", uz: "ajralmoq", ex: "We will part after the meeting.", hint: "part — qism: ajralganda har kim alohida qism bo'ladi." },
   { en: "hurry", uz: "shoshilmoq", ex: "We must hurry to catch the bus.", hint: "Hurry up! — kinolarda eng ko'p eshitiladigan \"Tez bo'l!\"." },
-  { en: "cafeteria", uz: "kafeteriy", ex: "Students line up for coffee in the cafeteria.", hint: "cafe so'zi ichida: o'zingiz olib yeydigan kafe." },
+  { en: "cafeteria", uz: "universitet oshxonasi", ex: "Students line up for coffee in the cafeteria.", hint: "cafe so'zi ichida: o'zingiz olib yeydigan kafe." },
   { en: "hurry out", uz: "shoshib chiqmoq", ex: "He hurried out after the meeting ended.", hint: "hurry (shoshilmoq) + out (tashqariga)." },
 ];
 let savedData = JSON.parse(localStorage.getItem('flashcardProgress'));
