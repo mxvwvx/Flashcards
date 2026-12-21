@@ -14,7 +14,7 @@ const allWords = [
   { en: "recent", uz: "yaqindagi", ex: "I saw a recent news report on TV.", hint: "\"Recent\" papkasi: yaqinda ochilgan fayllar." },
   { en: "complaining", uz: "shikoyat qilish", ex: "He is always complaining about the bad weather in winter.", hint: "Kitobdagi \"shikoyat va takliflar\" — complaints." },
   { en: "guts", uz: "jur'at", ex: "It took a lot of guts to speak in front of the crowd.", hint: "Guts — ichak; o'zbekchadagi \"yurak yutish\" kabi jur'at." },
-  { en: "dream girl", uz: "orzu qizi", ex: "He finally met his dream girl at the party.", hint: "dream (orzu) + girl (qiz): so'zma-so'z orzu qizi." },
+  { en: "dream girl", uz: "orzudagi qiz", ex: "He finally met his dream girl at the party.", hint: "dream (orzu) + girl (qiz): so'zma-so'z orzudagi qiz." },
   { en: "me club room", uz: "klub xonasi", ex: "We will meet in the me club room after class.", hint: "my club room: o'z klubingizning xonasi." },
   { en: "just after me", uz: "mendan sal keyin", ex: "She arrived at the station just after me.", hint: "just (sal) + after (keyin) + me (men)." },
   { en: "crawl along", uz: "sekin siljimoq", ex: "The old car had to crawl along the busy street.", hint: "crawl (emaklamoq): mashina emaklagandek siljiydi." },
