@@ -66,7 +66,7 @@ const allWords = [
 ];
 
 
-];
+
 let savedData = JSON.parse(localStorage.getItem('flashcardProgress'));
 let mistakeStats = JSON.parse(localStorage.getItem('flashcardMistakes')) || {};
 let sessionHistory = JSON.parse(localStorage.getItem('flashcardHistory')) || [];
