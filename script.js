@@ -69,6 +69,26 @@ const allWords = [
   { en: "dealing with", uz: "boshqarish, uddalash", ex: "She is good at dealing with angry customers.", hint: "'Dil' (kelishuv/ish) — qiyin vaziyatni hal qilib, uddalash." },
   { en: "crisps", uz: "kartoshka chipslari", ex: "He bought a packet of crisps.", hint: "'Krisps' — yeganda 'qirs-qirs' etadigan chips." },
   { en: "rubbish", uz: "axlat, chiqindi", ex: "Put the rubbish in the bin.", hint: "'Rabish' — keraksiz chiqindi, chelakka tushadigan axlat." },
+  { en: "single", uz: "ajratib olmoq, tanlab olmoq", ex: "I single out the red apple.", hint: "'Singl' (bitta/alohida) — ko'pchilik ichidan bittasini ajratib tanlash." },
+  { en: "individual", uz: "alohida, yakka", ex: "She chose an individual style.", hint: "'Individual' — o'zbekchadagi 'individual yondashuv': har kimning o'ziga xos, yakka shakli." },
+  { en: "separate bin", uz: "maxsus turdagi chiqindilar uchun alohida quti", ex: "We put plastic in a separate bin.", hint: "'Separeyt' (ajratmoq) + bin (quti) — plastik va axlat uchun alohida chelak." },
+  { en: "deal", uz: "shug'ullanmoq, hal qilmoq", ex: "I deal with the problem quickly.", hint: "'Dil' — kelishuv/ish; 'deal with' = muammoni o'z bo'yniga olib hal qilish." },
+  { en: "reaction", uz: "reaksiya, javobiy ta'sir, munosabat", ex: "She smiled as a reaction to the joke.", hint: "Kimyodagi 'reaksiya' kabi: zarbaga darhol qaytgan javob." },
+  { en: "unfair", uz: "adolatsiz, nohaq", ex: "It is unfair to cheat.", hint: "un (emas) + fair (adolatli) — hakam ko'z yumgan nohaq o'yin." },
+  { en: "openly", uz: "ochiqchasiga, yashirmay", ex: "He leaves his books openly on the table.", hint: "'Open' (ochiq) + ly — pardasiz, stol ustida yashirmay qo'yish." },
+  { en: "ASAP", uz: "imkon qadar tez", ex: "Can you call me ASAP?", hint: "As Soon As Possible bosh harflari — 'hoziroq, kechiktirmay'." },
+  { en: "resolve", uz: "hal qilmoq, yechim topmoq", ex: "We resolve the problem quickly.", hint: "'Rezolyutsiya' — bahsni yopib, muammoga aniq nuqta qo'yish." },
+  { en: "psychological", uz: "psixologik, ruhiy", ex: "He has a psychological fear of spiders.", hint: "'Psixologiya' — tana emas, miya va qo'rquv bilan bog'liq." },
+  { en: "the sooner the better", uz: "erta bo'lsa, yaxshiroq, tezroq bo'lsa, yaxshiroq", ex: "Finish the work now, the sooner the better.", hint: "'Soon' (tez) + 'better' (yaxshiroq) — qanchalik erta bitirsang, shunchalik tinch." },
+  { en: "perfectly", uz: "mukammal, benuqson", ex: "She solved the puzzle perfectly.", hint: "'Perfekt' (a'lo) — birorta ham dog'siz, 100% to'g'ri." },
+  { en: "proof", uz: "isbot, dalil", ex: "The fingerprint is proof of his visit.", hint: "Barmoq izi yoki kamera videosi — 'mana isbot!' degan dalil." },
+  { en: "mind", uz: "fikr", ex: "My mind says we should wait.", hint: "'Maynd' — 'Never mind' (parvo qilma)dagi aql/fikr markazi." },
+  { en: "latest", uz: "eng so'nggi, yangi", ex: "This is the latest book.", hint: "'Late' (kech)dan — eng kech chiqqan, ya'ni eng yangi versiya." },
+  { en: "joke", uz: "hazil qilmoq, mazah qilmoq", ex: "She jokes with her brother at dinner.", hint: "'Jok' — davrani kuldiradigan qisqa hazil." },
+  { en: "shelf", uz: "polka, tokcha", ex: "The books are on the shelf.", hint: "'Shelf' — devorga qoqilgan kitob va o'yinchoq tokchasi." },
+  { en: "bully", uz: "bezori, zulm qiluvchi", ex: "The bully pushes the smaller kids.", hint: "'Bulli' — maktabda kichik bolalarni turtib yuradigan bezori." },
+
+```
 ];
 let savedData = JSON.parse(localStorage.getItem('flashcardProgress'));
 let mistakeStats = JSON.parse(localStorage.getItem('flashcardMistakes')) || {};
