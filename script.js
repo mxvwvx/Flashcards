@@ -1,6 +1,10 @@
 const allWords = [
-  
- { en: "abuse", uz: "yomon muomala, zo'ravonlik", ex: "The charity helps victims of abuse.", hint: "'Ebyuz' — 'use' (ishlatish) so'zining yomon turi: birovni ezib, yomon muomala qilish." },
+  { en: "wrapper", uz: "qog'oz, o'rov", ex: "Please throw that empty chocolate wrapper into the bin.", hint: "wrap (o'ramoq) + er: narsani o'rab turadigan qog'oz yoki qadoq." },
+  { en: "clang", uz: "jarang, jaranglash, taqillash", ex: "The heavy metal door closed with a loud clang.", hint: "Temir eshik qattiq yopilganda chiqadigan 'klang!' ovozi." },
+  { en: "step back", uz: "orqaga chekinmoq, ortga qadam tashlamoq", ex: "Please step back so everyone can see the painting clearly.", hint: "step (qadam) + back (orqaga): bitta qadam ortga tashlash." },
+  { en: "deep voice", uz: "past ovoz, yo'g'on ovoz", ex: "He spoke to the little boy with a deep voice.", hint: "deep (chuqur) + voice (ovoz): yo'g'on, past ohangli ovoz." },
+  { en: "immediately", uz: "darhol, zudlik bilan, shu zahoti", ex: "Please call the doctor immediately because he feels very sick.", hint: "in (ichida) + media (o'rta/vaqt): hech qanday tanaffussiz, shu zahoti." },
+  { en: "abuse", uz: "yomon muomala, zo'ravonlik", ex: "The charity helps victims of abuse.", hint: "'Ebyuz' — 'use' (ishlatish) so'zining yomon turi: birovni ezib, yomon muomala qilish." },
   { en: "generosity", uz: "saxiylik, oliyjanoblik", ex: "Thank you for your generosity.", hint: "'Jenerositi' — general kabi kengqalb, hamma bilan bo'lishadigan saxiy odam." },
   { en: "cause", uz: "sabab, omil", ex: "Speeding is a major cause of accidents.", hint: "'Koz' — ko'z oldingda turgan asosiy sabab." },
   { en: "thrill of", uz: "...ning zavqi, hayajoni", ex: "He loves the thrill of fast driving.", hint: "'Tril' — triller kino ko'rgandek yurakni tez urdiradigan zavq." },
