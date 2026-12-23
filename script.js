@@ -88,7 +88,7 @@ const allWords = [
   { en: "shelf", uz: "polka, tokcha", ex: "The books are on the shelf.", hint: "'Shelf' — devorga qoqilgan kitob va o'yinchoq tokchasi." },
   { en: "bully", uz: "bezori, zulm qiluvchi", ex: "The bully pushes the smaller kids.", hint: "'Bulli' — maktabda kichik bolalarni turtib yuradigan bezori." },
 
-```
+
 ];
 let savedData = JSON.parse(localStorage.getItem('flashcardProgress'));
 let mistakeStats = JSON.parse(localStorage.getItem('flashcardMistakes')) || {};
