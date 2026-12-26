@@ -1,42 +1,13 @@
-const allWords = [
-{ en: "particular", uz: "tafsilot, detal", ex: "Show me the particulars of the story.", hint: "'Partikulyar' — umumiy emas, aynan bitta mayda detal." },
-  { en: "registry", uz: "reyestr, qayd etish idorasi", ex: "The school keeps a registry of students.", hint: "'Registratsiya' — hujjat va ismlar rasman yozib qo'yiladigan joy." },
-  { en: "low-key", uz: "soddaroq, kam e'tiborli", ex: "The party was low-key and quiet.", hint: "Low (past) + key (kalit) — dabdabasiz, sokin va kamtarin." },
-  { en: "groom", uz: "kuyov", ex: "The groom smiles at his family.", hint: "To'ydagi kuyov (bride — kelin, groom — kuyov)." },
-  { en: "appealing", uz: "jozibali, qiziqarli", ex: "The bright colors are appealing.", hint: "'Apellyatsiya' / o'ziga tortish — ko'zni o'ziga jalb qiladigan." },
-  { en: "stag party", uz: "kuyov navkarlar ziyofati", ex: "They planned a stag party.", hint: "Stag (erkak bug'u) — uylanishdan oldingi erkaklar bazmi." },
-  { en: "hen party", uz: "kelinlik oqshomi", ex: "She will have a hen party.", hint: "Hen (tovuq/makiyon) — turmushga chiqish oldidagi qizlar bazmi." },
-  { en: "maid", uz: "xizmatkor ayol, farrosh", ex: "The maid cleans the house daily.", hint: "'Meyd' — xonani tartibga keltirib, tozalaydigan xodim." },
-  { en: "honor", uz: "sharaf, obro'", ex: "She has great honor in the school.", hint: "'Onor' — hurmat va yuksak obro'." },
-  { en: "bridesmaid", uz: "kelinning dugonasi, yordamchisi", ex: "The bridesmaid helped the bride today.", hint: "Bride (kelin) + maid (hamroh) — to'yda kelin yonida yuradigan dugona." },
-  { en: "exhausting", uz: "charchatadigan, holdan toydiradigan", ex: "The long walk was exhausting.", hint: "'Ekzost' (gaz chiqish) — kuch-quvvatni butunlay tugatadigan." },
-  { en: "reveal", uz: "oshkor qilmoq, sirini ochmoq", ex: "She will reveal the surprise soon.", hint: "Pardani tortib, yashirin sirni ko'rsatish." },
-  { en: "seem", uz: "tuyulmoq, ko'rinmoq", ex: "He seems very happy today.", hint: "'Sim' — aniq fakt emas, tashqaridan shunday ko'rinish." },
-  { en: "feature", uz: "xususiyat, belgi", ex: "The big window is a feature of the house.", hint: "Telefondagi 'feature' — qurilmaning o'ziga xos funksiyasi." },
-  { en: "impressive", uz: "ta'sirli, ajoyib, qoyilmaqom", ex: "The tall building is impressive.", hint: "'Impressiya' — ko'rganda 'voy!' deydigan kuchli taassurot." },
-  { en: "pagoda", uz: "pagoda (sharqiy ibodatxona)", ex: "We visited a pagoda near the park.", hint: "Osiyodagi qavat-qavat egri tomli minora/ibodatxona." },
-  { en: "massive skyscraper", uz: "ulkan osmono'par bino", ex: "The massive skyscraper stands near the park.", hint: "Massive (bahaybat) + skyscraper (osmonni tiragan bino)." },
-  { en: "scuba", uz: "akvalang", ex: "He checked his scuba gear before the dive.", hint: "Suv ostida nafas olish balloni va anjomlari." },
-  { en: "reef", uz: "rif, marjon qoyasi", ex: "We saw a colorful reef while swimming.", hint: "Dengiz tubidagi marjon va tosh tizmasi." },
-  { en: "coral", uz: "marjon, marjon rang", ex: "She wore a coral dress.", hint: "Dengiz marjoni va uning pushti-to'q sariq rangi." },
-  { en: "nowhere", uz: "hech qayerda, hech qayerga", ex: "I looked everywhere, but found it nowhere.", hint: "No (yo'q) + where (qayer) — butunlay bo'sh joy." },
-  { en: "species", uz: "tur, xil, toifa", ex: "She likes a new species of tea.", hint: "Biologiyadagi 'tur' — o'xshash organizmlar guruhi." },
-  { en: "arrange", uz: "rejalashtirmoq, tashkil qilmoq", ex: "We arranged a picnic for Sunday.", hint: "'Aranjerovka' — tartibga solib, joy-joyiga qo'yish." },
-  { en: "man-made", uz: "inson qo'li bilan yaratilgan", ex: "We visited a man-made bridge.", hint: "Tabiiy emas, odamlar qurgan narsa." },
-  { en: "gorge", uz: "dara, qoyali dara", ex: "The river runs through a deep gorge.", hint: "Tik qoyalar orasidan oqib o'tadigan tor jarlik." },
-  { en: "sight", uz: "diqqatga sazovor joy, manzara", ex: "The garden is a beautiful sight.", hint: "Ko'z bilan ko'riladigan chiroyli manzara." },
-  { en: "edition", uz: "nashr", ex: "I bought the new edition of the story.", hint: "Kitob yoki o'yinning yangi chiqarilgan nusxasi." },
-
-
-];
+let allWords = [];
 let savedData = JSON.parse(localStorage.getItem('flashcardProgress'));
 let mistakeStats = JSON.parse(localStorage.getItem('flashcardMistakes')) || {};
 let sessionHistory = JSON.parse(localStorage.getItem('flashcardHistory')) || [];
-let words = (savedData && savedData.words.length === allWords.length) ? savedData.words : [...allWords];
+let words = [];
 let unknownWords = savedData ? savedData.unknownWords : [];
 let index = savedData ? savedData.index : 0;
 let known = savedData ? savedData.known : 0;
 let unknown = savedData ? savedData.unknown : 0;
+
 const card = document.getElementById('card');
 const front = document.getElementById('word-front');
 const back = document.getElementById('word-back');
@@ -44,9 +15,24 @@ const exampleText = document.getElementById('word-example');
 const badgeYes = document.getElementById('badge-yes');
 const badgeNo = document.getElementById('badge-no');
 
+async function initApp() {
+    try {
+        const res = await fetch('words.json?v=' + Date.now());
+        allWords = await res.json();
+        words = (savedData && savedData.words && savedData.words.length === allWords.length) ? savedData.words : [...allWords];
+        if (!savedData || savedData.words.length !== allWords.length) {
+            unknownWords = []; index = 0; known = 0; unknown = 0;
+        }
+        loadCard();
+    } catch (err) {
+        front.innerText = "Xatolik! words.json yuklanmadi.";
+    }
+}
+
 function saveProgress() { localStorage.setItem('flashcardProgress', JSON.stringify({ words, unknownWords, index, known, unknown })); }
 
 function loadCard() {
+    if (words.length === 0) return;
     document.getElementById('known-count').innerText = known;
     document.getElementById('unknown-count').innerText = unknown;
     if (index >= words.length) {
@@ -67,7 +53,7 @@ function loadCard() {
     badgeNo.style.opacity = 0;
     front.innerText = words[index].en;
     back.innerText = words[index].uz;
-    exampleText.innerText = `"${words[index].ex}"`;
+    exampleText.innerText = words[index].ex ? `"${words[index].ex}"` : "";
     document.getElementById('progress').innerText = `${index + 1} / ${words.length}`;
     setTimeout(() => card.style.transition = 'transform 0.4s ease', 30);
     document.getElementById('ai-box').style.display = 'none';
@@ -188,7 +174,6 @@ window.addEventListener('pointerup', () => {
     else { card.style.transition = 'transform 0.3s ease'; card.style.transform = 'translateX(0) rotate(0deg)'; badgeYes.style.opacity = 0; badgeNo.style.opacity = 0; }
     currentX = 0;
 });
-loadCard();
 
 function getMnemonic(e) {
     if (e) e.stopPropagation();
@@ -200,3 +185,4 @@ function getMnemonic(e) {
     btn.style.display = 'none';
 }
 
+initApp();
