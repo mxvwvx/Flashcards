@@ -1,1 +1,164 @@
-[]
+[
+  {
+    "en": "take up",
+    "uz": "shugʻullana boshlamoq, boshlamoq",
+    "ex": "He wants to take up tennis.",
+    "hint": "Yangi ishni boshlash uchun o'zingni 'tepaga' tortasan."
+  },
+  {
+    "en": "clay",
+    "uz": "gil, loy, tuproq",
+    "ex": "We shape clay and bake it.",
+    "hint": "Loydan idish yasayotganda qo'lga 'kelay' deydi."
+  },
+  {
+    "en": "bowls",
+    "uz": "boulz toʻplari",
+    "ex": "She rolled the bowls gently.",
+    "hint": "Inglizcha 'bowl' so'zidan kelib chiqqan yumaloq idish."
+  },
+  {
+    "en": "pottery",
+    "uz": "kulolchilik buyumlari, sopol idishlar",
+    "ex": "She bought a new pottery bowl for soup.",
+    "hint": "Pot (qozon) yasash san'ati - kulolchilik."
+  },
+  {
+    "en": "therapeutic",
+    "uz": "davolovchi, shifobaxsh, tinchlantiruvchi",
+    "ex": "A warm bath is therapeutic.",
+    "hint": "Terapevt shifokor davolagani kabi shifobaxsh."
+  },
+  {
+    "en": "plate",
+    "uz": "tarelka, likopcha, lagan",
+    "ex": "Put the food on a clean plate.",
+    "hint": "Plastinkaga (plate) o'xshash yassi idish."
+  },
+  {
+    "en": "mug",
+    "uz": "krujka, chashka",
+    "ex": "She drinks tea from a big mug.",
+    "hint": "Maktabda choy ichadigan katta 'mak' (mug)."
+  },
+  {
+    "en": "pot",
+    "uz": "qozon, kastryul",
+    "ex": "She cooks soup in a pot.",
+    "hint": "Ovqat pishiradigan qozon."
+  },
+  {
+    "en": "ceramics",
+    "uz": "kulolchilik, keramika",
+    "ex": "My mother makes ceramics for our kitchen.",
+    "hint": "Keramika idishlar."
+  },
+  {
+    "en": "pattern",
+    "uz": "naqsh, shakl, tartib",
+    "ex": "The bus follows a pattern each day.",
+    "hint": "Pasьyolkaning ko'chalari bir xil tartibda (pattern)."
+  },
+  {
+    "en": "sewing",
+    "uz": "tikish, tikuvchilik",
+    "ex": "She enjoys sewing clothes for her family.",
+    "hint": "Igna bilan 'sevib' tikish."
+  },
+  {
+    "en": "fabric",
+    "uz": "gazlama, mato, materiya",
+    "ex": "The dress is made of fabric.",
+    "hint": "Fabrikada ishlab chiqariladigan mato."
+  },
+  {
+    "en": "quilt",
+    "uz": "koʻrpa, qoraqoʻshma koʻrpa",
+    "ex": "The quilt is warm on cold nights.",
+    "hint": "Qishda 'qult' etib o'ranib oladigan ko'rpa."
+  },
+  {
+    "en": "patchwork",
+    "uz": "turli qismlardan yigʻmoq, jamlamoq",
+    "ex": "She patchworks a quilt for her mother.",
+    "hint": "Patch (yamoq) larni biriktirib ish qilish."
+  },
+  {
+    "en": "blanket",
+    "uz": "adyol, koʻrpa",
+    "ex": "I pull the blanket over me at night.",
+    "hint": "Baland (blank) joyni yopuvchi adyol."
+  },
+  {
+    "en": "although",
+    "uz": "garchi, har qancha ...-da",
+    "ex": "Although it is cold, we go outside.",
+    "hint": "Al hol, garchi shunday bo'lsa-da."
+  },
+  {
+    "en": "script",
+    "uz": "ssenariy, matn",
+    "ex": "The script is on the table.",
+    "hint": "Aktyorlar o'qiydigan matn - ssenariy."
+  },
+  {
+    "en": "invent",
+    "uz": "ixtiro qilmoq, yaratmoq",
+    "ex": "She invents a new toy for kids.",
+    "hint": "Yangi narsa o'ylab topish."
+  },
+  {
+    "en": "puppy love",
+    "uz": "yengil, jiddiy boʻlmagan sevgi",
+    "ex": "They felt puppy love at school",
+    "hint": "Kuchukcha (puppy)dek o'ynoqi, bolalarcha muhabbat."
+  },
+  {
+    "en": "respond",
+    "uz": "javob bermoq",
+    "ex": "She will respond to the email tomorrow.",
+    "hint": "Spond - sponsor javob qaytarishi."
+  },
+  {
+    "en": "tingly",
+    "uz": "jimir-jimir qiladigan, jizillaydigan, qichishadigan",
+    "ex": "My foot feels tingly after the walk.",
+    "hint": "Tirikdek jimir-jimir qiladigan his."
+  },
+  {
+    "en": "passion",
+    "uz": "ishtiyoq, qiziqish",
+    "ex": "He has passion for music.",
+    "hint": "Pazanda qilib sevib bajaradigan ishtiyoq."
+  },
+  {
+    "en": "truly",
+    "uz": "haqiqatan, chindan, chin dildan",
+    "ex": "She smiled truly when she received the gift.",
+    "hint": "True (rost) so'zidan, chin dildan."
+  },
+  {
+    "en": "introduce",
+    "uz": "tanishtirmoq, taqdim etmoq",
+    "ex": "I will introduce you to my brother.",
+    "hint": "In-troduce: uni ichkariga kiritib tanishtirmoq."
+  },
+  {
+    "en": "flashed back at me",
+    "uz": "tezda qarab koʻrdi",
+    "ex": "Her eyes flashed back at me.",
+    "hint": "Chaqmoqdek (flash) tez qarash."
+  },
+  {
+    "en": "several",
+    "uz": "bir nechta, bir qancha",
+    "ex": "I have several books in my bag.",
+    "hint": "Sever (sifatida) bir nechta narsa."
+  },
+  {
+    "en": "survey",
+    "uz": "soʻrovnoma, ijtimoiy soʻrov",
+    "ex": "We did a survey about food.",
+    "hint": "Seryozniy so'rovnoma o'tkazish."
+  }
+]
