@@ -177,3 +177,46 @@ function getMnemonic(e) {
 }
 
 initApp();
+function openDict() {
+    document.getElementById('dict-search').value = '';
+    renderDict(allWords);
+    document.getElementById('dict-modal').style.display = 'flex';
+}
+
+function closeDict() {
+    document.getElementById('dict-modal').style.display = 'none';
+}
+
+function filterDict() {
+    const q = document.getElementById('dict-search').value.trim().toLowerCase();
+    const filtered = allWords.filter(w =>
+        w.en.toLowerCase().includes(q) ||
+        w.uz.toLowerCase().includes(q)
+    );
+    renderDict(filtered);
+}
+
+function renderDict(list) {
+    document.getElementById('dict-count').innerText = list.length;
+    const container = document.getElementById('dict-list');
+    if (list.length === 0) {
+        container.innerHTML = `<div class="empty-msg">Hech narsa topilmadi 🔍</div>`;
+        return;
+    }
+    container.innerHTML = list.map(w => `
+        <div class="dict-item">
+            <div class="dict-item-top">
+                <span class="dict-en">${w.en}</span>
+                <button class="dict-sound" onclick="speakText('${w.en.replace(/'/g, "\\'")}')">🔊</button>
+            </div>
+            <div class="dict-uz">${w.uz}</div>
+            ${w.hint ? `<div class="dict-hint">💡 ${w.hint}</div>` : ''}
+        </div>
+    `).join('');
+}
+
+function speakText(text) {
+    const m = new SpeechSynthesisUtterance(text);
+    m.lang = 'en-US';
+    window.speechSynthesis.speak(m);
+}
