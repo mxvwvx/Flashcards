@@ -160,5 +160,167 @@
     "uz": "soʻrovnoma, ijtimoiy soʻrov",
     "ex": "We did a survey about food.",
     "hint": "Seryozniy so'rovnoma o'tkazish."
+  },
+  {
+    "en": "priority",
+    "uz": "ustuvorlik, birinchi navbatdagi vazifa, muhim ish",
+    "ex": "My priority is to finish homework.",
+    "hint": "Prioritet so'zidan kelib chiqqan, eng birinchi qilinishi kerak bo'lgan ish."
+  },
+  {
+    "en": "registry",
+    "uz": "reyestr, qayd etish idorasi",
+    "ex": "The school keeps a registry of students.",
+    "hint": "Registratsiya qilinadigan joy - reyestr."
+  },
+  {
+    "en": "untraditional",
+    "uz": "anʼanaviy boʻlmagan, nostandart",
+    "ex": "She wears an untraditional dress today.",
+    "hint": "Traditional (an'anaviy) so'ziga un- qo'shimchasi qo'shilib, uning teskarisini hosil qilgan."
+  },
+  {
+    "en": "low-key",
+    "uz": "sodda, kam koʻrinishli",
+    "ex": "The party was low-key and quiet.",
+    "hint": "Past kalit - e'tiborni tortmaydigan, sodda."
+  },
+  {
+    "en": "groom",
+    "uz": "kuyov",
+    "ex": "The groom smiles at his family.",
+    "hint": "To'ydagi kuyov."
+  },
+  {
+    "en": "bride",
+    "uz": "kelin",
+    "ex": "The bride wears a white dress.",
+    "hint": "Oq libosdagi kelin."
+  },
+  {
+    "en": "appealing",
+    "uz": "jozibali, qiziqarli",
+    "ex": "The bright colors are appealing.",
+    "hint": "Apellyatsiya qilib e'tiborni tortadigan - jozibali."
+  },
+  {
+    "en": "organise",
+    "uz": "tashkil qilmoq, uyushtirmoq",
+    "ex": "We organise a party on Saturday.",
+    "hint": "Organizatsiya qilmoq, tartibga solmoq."
+  },
+  {
+    "en": "load",
+    "uz": "koʻp, bisyor, moʻl",
+    "ex": "He bought a load of apples.",
+    "hint": "Yuk ortilgan, ya'ni juda ko'p."
+  },
+  {
+    "en": "flight",
+    "uz": "tepib yubormoq, havoga uchirmoq",
+    "ex": "He flighted the ball high.",
+    "hint": "Uchish (flight) fe'l shaklida tepib yubormoq ma'nosida."
+  },
+  {
+    "en": "stag",
+    "uz": "boʻydoqlar kechasi",
+    "ex": "The men had a stag party.",
+    "hint": "Stag - kiyik, erkaklar kechasi."
+  },
+  {
+    "en": "hen",
+    "uz": "tovuq",
+    "ex": "The hen lays an egg.",
+    "hint": "Tovuq."
+  },
+  {
+    "en": "responsibility",
+    "uz": "masʼuliyat, majburiyat",
+    "ex": "I have the responsibility to feed the dog.",
+    "hint": "Mas'uliyatli inson."
+  },
+  {
+    "en": "honor",
+    "uz": "sharaf, obroʻ",
+    "ex": "She has great honor in the school.",
+    "hint": "Faxr va sharaf."
+  },
+  {
+    "en": "maid",
+    "uz": "xizmatkor ayol, farrosh",
+    "ex": "The maid cleans the house daily.",
+    "hint": "Uyni tozalaydigan xizmatkor ayol."
+  },
+  {
+    "en": "bridesmaid",
+    "uz": "dugona, kelinning yordamchisi",
+    "ex": "The bridesmaid helped the bride today.",
+    "hint": "Kelinning (bride) yordamchisi (maid)."
+  },
+  {
+    "en": "quite",
+    "uz": "ancha, birmuncha",
+    "ex": "The soup is quite hot.",
+    "hint": "Kvitansiya narxi ancha qimmat."
+  },
+  {
+    "en": "cost",
+    "uz": "turmoq, arzimoq",
+    "ex": "The book costs five dollars.",
+    "hint": "Narxi qancha turishi."
+  },
+  {
+    "en": "hidden",
+    "uz": "yashirin, koʻzdan nari",
+    "ex": "I keep the key hidden under the mat.",
+    "hint": "Hide (berkitmoq) fe'lining sifati - yashirin."
+  },
+  {
+    "en": "general",
+    "uz": "umumiy, asosiy",
+    "ex": "The general rule is to wash hands.",
+    "hint": "General hamma narsani boshqaradi - umumiy."
+  },
+  {
+    "en": "exhausting",
+    "uz": "charchatadigan, holdan toydiradigan",
+    "ex": "The long walk was exhausting.",
+    "hint": "Gaz chiqarib yuborib charchatmoq (exhaust)."
+  },
+  {
+    "en": "reveal",
+    "uz": "oshkor qilmoq, sirlarini ochmoq",
+    "ex": "She will reveal the surprise soon.",
+    "hint": "Sirni ochib tashlamoq."
+  },
+  {
+    "en": "samey",
+    "uz": "bir xil, zerikarli, monoton",
+    "ex": "The meals are samey.",
+    "hint": "Same (bir xil) so'zidan - zerikarli darajada bir xil."
+  },
+  {
+    "en": "dynamics",
+    "uz": "dinamika, rivojlanish qonuniyatlari",
+    "ex": "The dynamics of our class change daily.",
+    "hint": "Dinamik harakat."
+  },
+  {
+    "en": "celebration",
+    "uz": "bayram, tantana, nishonlash",
+    "ex": "We have a celebration at home.",
+    "hint": "Celebrity'lar ishtirokidagi tantana."
+  },
+  {
+    "en": "recently",
+    "uz": "yaqinda, yaqindagina",
+    "ex": "I recently cleaned my room.",
+    "hint": "Yaqin o'tmishda sodir bo'lgan."
+  },
+  {
+    "en": "come up",
+    "uz": "paydo boʻlmoq, chiqmoq",
+    "ex": "A surprise came up today.",
+    "hint": "Tepadagidek kutilmaganda paydo bo'lib qolmoq."
   }
 ]
