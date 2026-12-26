@@ -1,30 +1,326 @@
-
 [
-  { "en": "particular", "uz": "tafsilot, detal", "ex": "Show me the particulars of the story.", "hint": "'Partikulyar' — umumiy emas, aynan bitta mayda detal." },
-  { "en": "registry", "uz": "reyestr, qayd etish idorasi", "ex": "The school keeps a registry of students.", "hint": "'Registratsiya' — hujjat va ismlar rasman yozib qo'yiladigan joy." },
-  { "en": "low-key", "uz": "soddaroq, kam e'tiborli", "ex": "The party was low-key and quiet.", "hint": "Low (past) + key (kalit) — dabdabasiz, sokin va kamtarin." },
-  { "en": "groom", "uz": "kuyov", "ex": "The groom smiles at his family.", "hint": "To'ydagi kuyov (bride — kelin, groom — kuyov)." },
-  { "en": "appealing", "uz": "jozibali, qiziqarli", "ex": "The bright colors are appealing.", "hint": "'Apellyatsiya' / o'ziga tortish — ko'zni o'ziga jalb qiladigan." },
-  { "en": "stag party", "uz": "kuyov navkarlar ziyofati", "ex": "They planned a stag party.", "hint": "Stag (erkak bug'u) — uylanishdan oldingi erkaklar bazmi." },
-  { "en": "hen party", "uz": "kelinlik oqshomi", "ex": "She will have a hen party.", "hint": "Hen (tovuq/makiyon) — turmushga chiqish oldidagi qizlar bazmi." },
-  { "en": "maid", "uz": "xizmatkor ayol, farrosh", "ex": "The maid cleans the house daily.", "hint": "'Meyd' — xonani tartibga keltirib, tozalaydigan xodim." },
-  { "en": "honor", "uz": "sharaf, obro'", "ex": "She has great honor in the school.", "hint": "'Onor' — hurmat va yuksak obro'." },
-  { "en": "bridesmaid", "uz": "kelinning dugonasi, yordamchisi", "ex": "The bridesmaid helped the bride today.", "hint": "Bride (kelin) + maid (hamroh) — to'yda kelin yonida yuradigan dugona." },
-  { "en": "exhausting", "uz": "charchatadigan, holdan toydiradigan", "ex": "The long walk was exhausting.", "hint": "'Ekzost' (gaz chiqish) — kuch-quvvatni butunlay tugatadigan." },
-  { "en": "reveal", "uz": "oshkor qilmoq, sirini ochmoq", "ex": "She will reveal the surprise soon.", "hint": "Pardani tortib, yashirin sirni ko'rsatish." },
-  { "en": "seem", "uz": "tuyulmoq, ko'rinmoq", "ex": "He seems very happy today.", "hint": "'Sim' — aniq fakt emas, tashqaridan shunday ko'rinish." },
-  { "en": "feature", "uz": "xususiyat, belgi", "ex": "The big window is a feature of the house.", "hint": "Telefondagi 'feature' — qurilmaning o'ziga xos funksiyasi." },
-  { "en": "impressive", "uz": "ta'sirli, ajoyib, qoyilmaqom", "ex": "The tall building is impressive.", "hint": "'Impressiya' — ko'rganda 'voy!' deydigan kuchli taassurot." },
-  { "en": "pagoda", "uz": "pagoda (sharqiy ibodatxona)", "ex": "We visited a pagoda near the park.", "hint": "Osiyodagi qavat-qavat egri tomli minora/ibodatxona." },
-  { "en": "massive skyscraper", "uz": "ulkan osmono'par bino", "ex": "The massive skyscraper stands near the park.", "hint": "Massive (bahaybat) + skyscraper (osmonni tiragan bino)." },
-  { "en": "scuba", "uz": "akvalang", "ex": "He checked his scuba gear before the dive.", "hint": "Suv ostida nafas olish balloni va anjomlari." },
-  { "en": "reef", "uz": "rif, marjon qoyasi", "ex": "We saw a colorful reef while swimming.", "hint": "Dengiz tubidagi marjon va tosh tizmasi." },
-  { "en": "coral", "uz": "marjon, marjon rang", "ex": "She wore a coral dress.", "hint": "Dengiz marjoni va uning pushti-to'q sariq rangi." },
-  { "en": "nowhere", "uz": "hech qayerda, hech qayerga", "ex": "I looked everywhere, but found it nowhere.", "hint": "No (yo'q) + where (qayer) — butunlay bo'sh joy." },
-  { "en": "species", "uz": "tur, xil, toifa", "ex": "She likes a new species of tea.", "hint": "Biologiyadagi 'tur' — o'xshash organizmlar guruhi." },
-  { "en": "arrange", "uz": "rejalashtirmoq, tashkil qilmoq", "ex": "We arranged a picnic for Sunday.", "hint": "'Aranjerovka' — tartibga solib, joy-joyiga qo'yish." },
-  { "en": "man-made", "uz": "inson qo'li bilan yaratilgan", "ex": "We visited a man-made bridge.", "hint": "Tabiiy emas, odamlar qurgan narsa." },
-  { "en": "gorge", "uz": "dara, qoyali dara", "ex": "The river runs through a deep gorge.", "hint": "Tik qoyalar orasidan oqib o'tadigan tor jarlik." },
-  { "en": "sight", "uz": "diqqatga sazovor joy, manzara", "ex": "The garden is a beautiful sight.", "hint": "Ko'z bilan ko'riladigan chiroyli manzara." },
-  { "en": "edition", "uz": "nashr", "ex": "I bought the new edition of the story.", "hint": "Kitob yoki o'yinning yangi chiqarilgan nusxasi." }
+  {
+    "en": "particular",
+    "uz": "tafsilot, detal",
+    "ex": "Show me the particulars of the story.",
+    "hint": "'Partikulyar' — umumiy emas, aynan bitta mayda detal."
+  },
+  {
+    "en": "registry",
+    "uz": "reyestr, qayd etish idorasi",
+    "ex": "The school keeps a registry of students.",
+    "hint": "'Registratsiya' — hujjat va ismlar rasman yozib qo'yiladigan joy."
+  },
+  {
+    "en": "low-key",
+    "uz": "soddaroq, kam e'tiborli",
+    "ex": "The party was low-key and quiet.",
+    "hint": "Low (past) + key (kalit) — dabdabasiz, sokin va kamtarin."
+  },
+  {
+    "en": "groom",
+    "uz": "kuyov",
+    "ex": "The groom smiles at his family.",
+    "hint": "To'ydagi kuyov (bride — kelin, groom — kuyov)."
+  },
+  {
+    "en": "appealing",
+    "uz": "jozibali, qiziqarli",
+    "ex": "The bright colors are appealing.",
+    "hint": "'Apellyatsiya' / o'ziga tortish — ko'zni o'ziga jalb qiladigan."
+  },
+  {
+    "en": "stag party",
+    "uz": "kuyov navkarlar ziyofati",
+    "ex": "They planned a stag party.",
+    "hint": "Stag (erkak bug'u) — uylanishdan oldingi erkaklar bazmi."
+  },
+  {
+    "en": "hen party",
+    "uz": "kelinlik oqshomi",
+    "ex": "She will have a hen party.",
+    "hint": "Hen (tovuq/makiyon) — turmushga chiqish oldidagi qizlar bazmi."
+  },
+  {
+    "en": "maid",
+    "uz": "xizmatkor ayol, farrosh",
+    "ex": "The maid cleans the house daily.",
+    "hint": "'Meyd' — xonani tartibga keltirib, tozalaydigan xodim."
+  },
+  {
+    "en": "honor",
+    "uz": "sharaf, obro'",
+    "ex": "She has great honor in the school.",
+    "hint": "'Onor' — hurmat va yuksak obro'."
+  },
+  {
+    "en": "bridesmaid",
+    "uz": "kelinning dugonasi, yordamchisi",
+    "ex": "The bridesmaid helped the bride today.",
+    "hint": "Bride (kelin) + maid (hamroh) — to'yda kelin yonida yuradigan dugona."
+  },
+  {
+    "en": "exhausting",
+    "uz": "charchatadigan, holdan toydiradigan",
+    "ex": "The long walk was exhausting.",
+    "hint": "'Ekzost' (gaz chiqish) — kuch-quvvatni butunlay tugatadigan."
+  },
+  {
+    "en": "reveal",
+    "uz": "oshkor qilmoq, sirini ochmoq",
+    "ex": "She will reveal the surprise soon.",
+    "hint": "Pardani tortib, yashirin sirni ko'rsatish."
+  },
+  {
+    "en": "seem",
+    "uz": "tuyulmoq, ko'rinmoq",
+    "ex": "He seems very happy today.",
+    "hint": "'Sim' — aniq fakt emas, tashqaridan shunday ko'rinish."
+  },
+  {
+    "en": "feature",
+    "uz": "xususiyat, belgi",
+    "ex": "The big window is a feature of the house.",
+    "hint": "Telefondagi 'feature' — qurilmaning o'ziga xos funksiyasi."
+  },
+  {
+    "en": "impressive",
+    "uz": "ta'sirli, ajoyib, qoyilmaqom",
+    "ex": "The tall building is impressive.",
+    "hint": "'Impressiya' — ko'rganda 'voy!' deydigan kuchli taassurot."
+  },
+  {
+    "en": "pagoda",
+    "uz": "pagoda (sharqiy ibodatxona)",
+    "ex": "We visited a pagoda near the park.",
+    "hint": "Osiyodagi qavat-qavat egri tomli minora/ibodatxona."
+  },
+  {
+    "en": "massive skyscraper",
+    "uz": "ulkan osmono'par bino",
+    "ex": "The massive skyscraper stands near the park.",
+    "hint": "Massive (bahaybat) + skyscraper (osmonni tiragan bino)."
+  },
+  {
+    "en": "scuba",
+    "uz": "akvalang",
+    "ex": "He checked his scuba gear before the dive.",
+    "hint": "Suv ostida nafas olish balloni va anjomlari."
+  },
+  {
+    "en": "reef",
+    "uz": "rif, marjon qoyasi",
+    "ex": "We saw a colorful reef while swimming.",
+    "hint": "Dengiz tubidagi marjon va tosh tizmasi."
+  },
+  {
+    "en": "coral",
+    "uz": "marjon, marjon rang",
+    "ex": "She wore a coral dress.",
+    "hint": "Dengiz marjoni va uning pushti-to'q sariq rangi."
+  },
+  {
+    "en": "nowhere",
+    "uz": "hech qayerda, hech qayerga",
+    "ex": "I looked everywhere, but found it nowhere.",
+    "hint": "No (yo'q) + where (qayer) — butunlay bo'sh joy."
+  },
+  {
+    "en": "species",
+    "uz": "tur, xil, toifa",
+    "ex": "She likes a new species of tea.",
+    "hint": "Biologiyadagi 'tur' — o'xshash organizmlar guruhi."
+  },
+  {
+    "en": "arrange",
+    "uz": "rejalashtirmoq, tashkil qilmoq",
+    "ex": "We arranged a picnic for Sunday.",
+    "hint": "'Aranjerovka' — tartibga solib, joy-joyiga qo'yish."
+  },
+  {
+    "en": "man-made",
+    "uz": "inson qo'li bilan yaratilgan",
+    "ex": "We visited a man-made bridge.",
+    "hint": "Tabiiy emas, odamlar qurgan narsa."
+  },
+  {
+    "en": "gorge",
+    "uz": "dara, qoyali dara",
+    "ex": "The river runs through a deep gorge.",
+    "hint": "Tik qoyalar orasidan oqib o'tadigan tor jarlik."
+  },
+  {
+    "en": "sight",
+    "uz": "diqqatga sazovor joy, manzara",
+    "ex": "The garden is a beautiful sight.",
+    "hint": "Ko'z bilan ko'riladigan chiroyli manzara."
+  },
+  {
+    "en": "edition",
+    "uz": "nashr",
+    "ex": "I bought the new edition of the story.",
+    "hint": "Kitob yoki o'yinning yangi chiqarilgan nusxasi."
+  },
+  {
+    "en": "take up",
+    "uz": "shugʻullana boshlamoq, boshlamoq",
+    "ex": "He wants to take up tennis.",
+    "hint": "Yangi ishga qo'lni TEKish (tak up) qilib boshlash."
+  },
+  {
+    "en": "clay",
+    "uz": "gil, loy, tuproq",
+    "ex": "We shape clay and bake it.",
+    "hint": "Qishloqda loydan KLEY yasash mumkin emas, chunki bu gil."
+  },
+  {
+    "en": "bowls",
+    "uz": "boulz toʻplari",
+    "ex": "She rolled the bowls gently.",
+    "hint": "Bouling o'ynaladigan idishga o'xshash to'plar."
+  },
+  {
+    "en": "pottery",
+    "uz": "kulolchilik buyumlari, sopol idishlar",
+    "ex": "She bought a new pottery bowl for soup.",
+    "hint": "POT (qozon) so'zidan kelib chiqqan, sopol buyumlar yasash."
+  },
+  {
+    "en": "therapeutic",
+    "uz": "davolovchi, shifobaxsh, tinchlantiruvchi",
+    "ex": "A warm bath is therapeutic.",
+    "hint": "Terapiya so'ziga o'xshash, davolovchi ma'noda."
+  },
+  {
+    "en": "plate",
+    "uz": "tarelka, likopcha, lagan",
+    "ex": "Put the food on a clean plate.",
+    "hint": "Plastinkaga (plate) o'xshagan yumaloq tarelka."
+  },
+  {
+    "en": "mug",
+    "uz": "krujka, chashka",
+    "ex": "She drinks tea from a big mug.",
+    "hint": "Katta magazin (mag) dan sotib olingan krujka."
+  },
+  {
+    "en": "pot",
+    "uz": "qozon, kastryul",
+    "ex": "She cooks soup in a pot.",
+    "hint": "Ovqat pishiradigan qozon."
+  },
+  {
+    "en": "ceramics",
+    "uz": "kulolchilik, keramika",
+    "ex": "My mother makes ceramics for our kitchen.",
+    "hint": "Seriyali qilinadigan keramika buyumlari."
+  },
+  {
+    "en": "pattern",
+    "uz": "naqsh, shakl, tartib",
+    "ex": "The bus follows a pattern each day.",
+    "hint": "Piterning naqshli kiyimi."
+  },
+  {
+    "en": "sewing",
+    "uz": "tikish, tikuvchilik",
+    "ex": "She enjoys sewing clothes for her family.",
+    "hint": "Igna bilan SEkin SEving (tikish)."
+  },
+  {
+    "en": "fabric",
+    "uz": "gazlama, mato, materiya",
+    "ex": "The dress is made of fabric.",
+    "hint": "Fabrikada ishlab chiqariladigan mato."
+  },
+  {
+    "en": "quilt",
+    "uz": "koʻrpa, qoraqoʻshma koʻrpa",
+    "ex": "The quilt is warm on cold nights.",
+    "hint": "Qishda kiyiladigan qalin ko'rpa."
+  },
+  {
+    "en": "patchwork",
+    "uz": "turli qismlardan yigʻmoq, jamlamoq",
+    "ex": "She patchworks a quilt for her mother.",
+    "hint": "Patch (yamamoq) va ish (work) so'zlarining birikishi."
+  },
+  {
+    "en": "blanket",
+    "uz": "adyol, koʻrpa",
+    "ex": "I pull the blanket over me at night.",
+    "hint": "Baland (blanket) qilib o'raladigan adyol."
+  },
+  {
+    "en": "although",
+    "uz": "garchi, har qancha ...-da",
+    "ex": "Although it is cold, we go outside.",
+    "hint": "Ol garchi deb tarjima qilinadi."
+  },
+  {
+    "en": "script",
+    "uz": "ssenariy, matn",
+    "ex": "The script is on the table.",
+    "hint": "Ssenariy matnini skaner qilish."
+  },
+  {
+    "en": "invent",
+    "uz": "ixtiro qilmoq, yaratmoq",
+    "ex": "She invents a new toy for kids.",
+    "hint": "Yangilikni internetga kiritish (invent)."
+  },
+  {
+    "en": "puppy love",
+    "uz": "yengil, jiddiy boʻlmagan sevgi",
+    "ex": "They felt puppy love at school",
+    "hint": "Kuchukchadek (puppy) o'tkinchi muhabbat."
+  },
+  {
+    "en": "respond",
+    "uz": "javob bermoq",
+    "ex": "She will respond to the email tomorrow.",
+    "hint": "Re-spondent so'zidan, javob qaytaruvchi."
+  },
+  {
+    "en": "tingly",
+    "uz": "jimir-jimir qiladigan, jizillaydigan, qichishadigan",
+    "ex": "My foot feels tingly after the walk.",
+    "hint": "Tiniq suvda oyoq jimir-jimir qilishi."
+  },
+  {
+    "en": "passion",
+    "uz": "ishtiyoq, qiziqish",
+    "ex": "He has passion for music.",
+    "hint": "Pishgan ishtiyoq, kuchli qiziqish."
+  },
+  {
+    "en": "truly",
+    "uz": "haqiqatan, chindan, chin dildan",
+    "ex": "She smiled truly when she received the gift.",
+    "hint": "True (rost) so'zidan haqiqatan ma'nosida."
+  },
+  {
+    "en": "introduce",
+    "uz": "tanishtirmoq, taqdim etmoq",
+    "ex": "I will introduce you to my brother.",
+    "hint": "In-produce ichkariga tanishtirib kiritish."
+  },
+  {
+    "en": "flashed back at me",
+    "uz": "tezda qarab koʻrdi",
+    "ex": "Her eyes flashed back at me.",
+    "hint": "Fleshka kabi tezda qaytib ko'rinish."
+  },
+  {
+    "en": "several",
+    "uz": "bir nechta, bir qancha",
+    "ex": "I have several books in my bag.",
+    "hint": "Sever (shimol) tomonda bir nechta uy bor."
+  },
+  {
+    "en": "survey",
+    "uz": "soʻrovnoma, ijtimoiy soʻrov",
+    "ex": "We did a survey about food.",
+    "hint": "Sektorlarda o'tkaziladigan so'rovnoma."
+  }
 ]
